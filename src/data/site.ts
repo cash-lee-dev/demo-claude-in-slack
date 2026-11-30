@@ -51,7 +51,7 @@ export const navLinks: NavLink[] = [
   { label: '招募夥伴', href: ORIGIN_SITE, external: true },
 ];
 
-export const contactLink: NavLink = { label: '聯絡我們', href: url('/contact/') };
+export const contactLink: NavLink = { label: 'Call us', href: url('/contact/') };
 
 /** 頁尾連結 */
 export const footerLinks = {
